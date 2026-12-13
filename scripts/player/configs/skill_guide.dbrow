@@ -36,7 +36,7 @@ data=unlock,30,Adamantite.
 data=unlock,40,Rune.
 data=unlock,50,Members: Granite.
 data=unlock,60,Members: Dragon.
-data=unlock,70,Members: Elf crystal\n     (with agility 50).
+data=unlock,70,Members: Elf crystal (with agility 50).
 
 // strength: I think this came later and only attack/defence was available at first
 // skill_guide_strength_weapons_and_armour: inv 421
@@ -103,31 +103,31 @@ data=name,Ranging - Armour
 data=advancement,Able to wear:
 data=inv,skill_guide_ranged_armour
 data=unlock,1,Plain leather items.
-data=unlock,1,Hard leather body (with defence 10).
-data=unlock,20,Studded leather body (with defence 20).
+data=unlock,1,Hard leather body\n(with defence 10).
+data=unlock,20,Studded leather body\n(with defence 20).
 data=unlock,20,Studded leather chaps.
 data=unlock,20,Coif.
-data=unlock,30,Members: Snakeskin body\n     (with defence 30).
-data=unlock,30,Members: Snakeskin chaps\n     (with defence 30).
-data=unlock,30,Members: Snakeskin vambraces\n     (with defence 30).
-data=unlock,30,Members: Snakeskin bandana\n     (with defence 30).
-data=unlock,30,Members: Snakeskin boots\n     (with defence 30).
-data=unlock,40,Members: Rangers boots.
-data=unlock,40,Members: Robin hood hat.
+data=unlock,30,Members: Snakeskin body\n(with defence 30).
+data=unlock,30,Members: Snakeskin chaps\n(with defence 30).
+data=unlock,30,Members: Snakeskin vambraces\n(with defence 30).
+data=unlock,30,Members: Snakeskin bandana\n(with defence 30).
+data=unlock,30,Members: Snakeskin boots\n(with defence 30).
+data=unlock,40,Members: Ranger boots.
+data=unlock,40,Members: Robin Hood hat.
 data=unlock,40,Green dragonhide vambraces.
 data=unlock,40,Green dragonhide chaps.
 // [sic] exact number of spaces
-data=unlock,40,Green dragonhide body\n     (with defence 40).
+data=unlock,40,Green dragonhide body\n(with defence 40).
 // note: derived from 2007 clientscript and uses differences from above
 data=unlock,50,Members: Blue dragonhide vambraces.
 data=unlock,50,Members: Blue dragonhide chaps.
-data=unlock,50,Members: Blue dragonhide body\n     (with defence 40).
+data=unlock,50,Members: Blue dragonhide body\n(with defence 40).
 data=unlock,60,Members: Red dragonhide vambraces.
 data=unlock,60,Members: Red dragonhide chaps.
-data=unlock,60,Members: Red dragonhide body\n     (with defence 40).
+data=unlock,60,Members: Red dragonhide body\n(with defence 40).
 data=unlock,70,Members: Black dragonhide vambraces.
 data=unlock,70,Members: Black dragonhide chaps.
-data=unlock,70,Members: Black dragonhide body\n     (with defence 40).
+data=unlock,70,Members: Black dragonhide body\n(with defence 40).
 
 // ----
 
@@ -142,6 +142,7 @@ data=op,Armour,skill_guide_magic_armour
 [skill_guide_magic_spells]
 table=skill_guides
 data=name,Magic - Spells
+data=advancement,
 data=unlock,-1,"To view the available spells, select the\nspellbook icon on the side interface.\nYou can see what each spell does by\nmoving your mouse over its icon."
 
 // note: derived from 2007 clientscript
@@ -149,18 +150,19 @@ data=unlock,-1,"To view the available spells, select the\nspellbook icon on the 
 [skill_guide_magic_armour]
 table=skill_guides
 data=name,Magic - Armour
+data=advancement,Able to wear:
 data=inv,skill_guide_magic_armour
 data=unlock,20,Members: Wizard boots.
-data=unlock,40,Members: Mystic hat\n     (with defence 20).
-data=unlock,40,Members: Mystic robe top\n     (with defence 20).
-data=unlock,40,Members: Mystic robe bottom\n     (with defence 20).
-data=unlock,40,Members: Mystic gloves\n     (with defence 20).
-data=unlock,40,Members: Mystic boots\n     (with defence 20).
-data=unlock,40,Members: Splitbark helm\n     (with defence 40).
-data=unlock,40,Members: Splitbark body\n     (with defence 40).
-data=unlock,40,Members: Splitbark legs\n     (with defence 40).
-data=unlock,40,Members: Splitbark gauntlets\n     (with defence 40).
-data=unlock,40,Members: Splitbark greaves\n     (with defence 40).
+data=unlock,40,Members: Mystic hat (with defence 20).
+data=unlock,40,Members: Mystic robe top (with defence 20).
+data=unlock,40,Members: Mystic robe bottom (with defence 20).
+data=unlock,40,Members: Mystic gloves (with defence 20).
+data=unlock,40,Members: Mystic boots (with defence 20).
+data=unlock,40,Members: Splitbark helm (with defence 40).
+data=unlock,40,Members: Splitbark body (with defence 40).
+data=unlock,40,Members: Splitbark legs (with defence 40).
+data=unlock,40,Members: Splitbark gauntlets (with defence 40).
+data=unlock,40,Members: Splitbark greaves (with defence 40).
 
 // ----
 
@@ -177,7 +179,7 @@ data=advancement,
 data=inv,skill_guide_prayer
 data=unlock,-1,"To view the available prayers, select\nthe Prayer icon on the side interface.\nYou can see what each Prayer does by\nmoving your mouse over its icon."
 data=unlock,-1,
-data=unlock,50,Members: Use completed prayerbooks\nto bless holy and unholy symbols.
+data=unlock,50,Members: Use completed prayer books\nto bless holy and unholy symbols.
 // ----
 
 [skill_guide_agility]
@@ -331,7 +333,6 @@ data=lookup,thieving
 data=op,Pickpocket,skill_guide_thieving_pickpocket
 data=op,Stalls,skill_guide_thieving_stalls
 data=op,Chests,skill_guide_thieving_chests
-// skill_guide_thieving_chests: inv 274
 // skill_guide_thieving_other: inv 415
 
 // note: derived from 2007 clientscript
