@@ -802,11 +802,11 @@ stock11=slayer_broad_arrows,1
 stock12=slayer_staff,1
 stock13=slayer_nosepeg,1
 
-[skill_guide_prayer_prayer]
+[skill_guide_prayer]
 size=30
 stock3=blessedstar,1
 
-[skill_guide_farming_allotments]
+[skill_guide_farming_veg]
 size=30
 stock1=potato,1
 stock2=onion,1
