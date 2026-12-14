@@ -1,3 +1,7 @@
+[debugproc,ent] // temp for testing
+%macro_event = 999;
+mes("Your next woodcutting attempt will spawn an Ent.");
+
 [oploc1,_tree] @attempt_cut_tree;
 // "hidden" op
 [oploc3,_tree] @cut_tree;
@@ -46,9 +50,12 @@ if (inv_freespace(inv) < 1) {
     return;
 }
 
-if (afk_event = ^true) {
+if (%macro_event = 999 & loc_param(ent) ! null) { // temp for testing
+    ~macro_event_ent_spawn;
+    return;
+} else if (afk_event = ^true) {
     if(loc_param(ent) = null) {
-        @macro_randomwoodcuttingachey;
+        @macro_randomwoodcutting_no_ent;
     }
     @macro_randomwoodcutting;
 }
