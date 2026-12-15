@@ -36,7 +36,7 @@ data=unlock,30,Adamantite.
 data=unlock,40,Rune.
 data=unlock,50,Members: Granite.
 data=unlock,60,Members: Dragon.
-data=unlock,70,Members: Elf crystal\n     @dbl@(with agility 50).
+data=unlock,70,Members: Elf crystal (with agility 50).
 
 // strength: I think this came later and only attack/defence was available at first
 // skill_guide_strength_weapons_and_armour: inv 421
@@ -72,13 +72,13 @@ data=unlock,20,Willow bows.\n          Ammo: Arrows up to mithril.
 // [sic] exact number of spaces
 data=unlock,30,Maple bows.\n          Ammo: Arrows up to adamant.
 // [sic] exact number of spaces
-data=unlock,30,Members: Ogre composite bows.\n          @dbl@Ammo: Brutal Arrows up to Rune.
+data=unlock,30,Members: Ogre composite bows.\n          Ammo: Brutal Arrows up to Rune.
 // [sic] exact number of spaces
-data=unlock,40,Members: Yew bows.\n          @dbl@Ammo: Arrows up to rune.
+data=unlock,40,Members: Yew bows.\n          Ammo: Arrows up to rune.
 // [sic] exact number of spaces
-data=unlock,50,Members: Magic bows.\n          @dbl@Ammo: Arrows up to rune.
+data=unlock,50,Members: Magic bows.\n          Ammo: Arrows up to rune.
 // [sic] exact number of spaces
-data=unlock,70,Members: Crystal bows (with agility 50).\n          @dbl@Ammo: None.
+data=unlock,70,Members: Crystal bows (with agility 50).\n          Ammo: None.
 
 // note: derived from 2007 clientscript
 // todo: members only
@@ -103,31 +103,31 @@ data=name,Ranging - Armour
 data=advancement,Able to wear:
 data=inv,skill_guide_ranged_armour
 data=unlock,1,Plain leather items.
-data=unlock,1,Hard leather body (with defence 10).
-data=unlock,20,Studded leather body (with defence 20).
+data=unlock,1,Hard leather body\n(with defence 10).
+data=unlock,20,Studded leather body\n(with defence 20).
 data=unlock,20,Studded leather chaps.
 data=unlock,20,Coif.
-data=unlock,30,Members: Snakeskin body\n     @dbl@(with defence 30).
-data=unlock,30,Members: Snakeskin chaps\n     @dbl@(with defence 30).
-data=unlock,30,Members: Snakeskin vambraces\n     @dbl@(with defence 30).
-data=unlock,30,Members: Snakeskin bandana\n     @dbl@(with defence 30).
-data=unlock,30,Members: Snakeskin boots\n     @dbl@(with defence 30).
-data=unlock,40,Members: Rangers boots.
-data=unlock,40,Members: Robin hood hat.
+data=unlock,30,Members: Snakeskin body\n(with defence 30).
+data=unlock,30,Members: Snakeskin chaps\n(with defence 30).
+data=unlock,30,Members: Snakeskin vambraces\n(with defence 30).
+data=unlock,30,Members: Snakeskin bandana\n(with defence 30).
+data=unlock,30,Members: Snakeskin boots\n(with defence 30).
+data=unlock,40,Members: Ranger boots.
+data=unlock,40,Members: Robin Hood hat.
 data=unlock,40,Green dragonhide vambraces.
 data=unlock,40,Green dragonhide chaps.
 // [sic] exact number of spaces
-data=unlock,40,Green dragonhide body\n     (with defence 40).
+data=unlock,40,Green dragonhide body\n(with defence 40).
 // note: derived from 2007 clientscript and uses differences from above
 data=unlock,50,Members: Blue dragonhide vambraces.
 data=unlock,50,Members: Blue dragonhide chaps.
-data=unlock,50,Members: Blue dragonhide body\n     @dbl@(with defence 40).
+data=unlock,50,Members: Blue dragonhide body\n(with defence 40).
 data=unlock,60,Members: Red dragonhide vambraces.
 data=unlock,60,Members: Red dragonhide chaps.
-data=unlock,60,Members: Red dragonhide body\n     @dbl@(with defence 40).
+data=unlock,60,Members: Red dragonhide body\n(with defence 40).
 data=unlock,70,Members: Black dragonhide vambraces.
 data=unlock,70,Members: Black dragonhide chaps.
-data=unlock,70,Members: Black dragonhide body\n     @dbl@(with defence 40).
+data=unlock,70,Members: Black dragonhide body\n(with defence 40).
 
 // ----
 
@@ -142,6 +142,7 @@ data=op,Armour,skill_guide_magic_armour
 [skill_guide_magic_spells]
 table=skill_guides
 data=name,Magic - Spells
+data=advancement,
 data=unlock,-1,"To view the available spells, select the\nspellbook icon on the side interface.\nYou can see what each spell does by\nmoving your mouse over its icon."
 
 // note: derived from 2007 clientscript
@@ -149,35 +150,36 @@ data=unlock,-1,"To view the available spells, select the\nspellbook icon on the 
 [skill_guide_magic_armour]
 table=skill_guides
 data=name,Magic - Armour
+data=advancement,Able to wear:
 data=inv,skill_guide_magic_armour
 data=unlock,20,Members: Wizard boots.
-data=unlock,40,Members: Mystic hat\n     @dbl@(with defence 20).
-data=unlock,40,Members: Mystic robe top\n     @dbl@(with defence 20).
-data=unlock,40,Members: Mystic robe bottom\n     @dbl@(with defence 20).
-data=unlock,40,Members: Mystic gloves\n     @dbl@(with defence 20).
-data=unlock,40,Members: Mystic boots\n     @dbl@(with defence 20).
-data=unlock,40,Members: Splitbark helm\n     @dbl@(with defence 40).
-data=unlock,40,Members: Splitbark body\n     @dbl@(with defence 40).
-data=unlock,40,Members: Splitbark legs\n     @dbl@(with defence 40).
-data=unlock,40,Members: Splitbark gauntlets\n     @dbl@(with defence 40).
-data=unlock,40,Members: Splitbark greaves\n     @dbl@(with defence 40).
+data=unlock,40,Members: Mystic hat (with defence 20).
+data=unlock,40,Members: Mystic robe top (with defence 20).
+data=unlock,40,Members: Mystic robe bottom (with defence 20).
+data=unlock,40,Members: Mystic gloves (with defence 20).
+data=unlock,40,Members: Mystic boots (with defence 20).
+data=unlock,40,Members: Splitbark helm (with defence 40).
+data=unlock,40,Members: Splitbark body (with defence 40).
+data=unlock,40,Members: Splitbark legs (with defence 40).
+data=unlock,40,Members: Splitbark gauntlets (with defence 40).
+data=unlock,40,Members: Splitbark greaves (with defence 40).
 
 // ----
 
-[skill_guide_prayer]
+[skill_guide_prayer_ops]
 table=skill_guide_ops
 data=lookup,prayer
-data=op,Prayer,skill_guide_prayer_prayer
+data=op,Prayer,skill_guide_prayer
 
 // note: derived from 2007 clientscript
-[skill_guide_prayer_prayer]
+[skill_guide_prayer]
 table=skill_guides
 data=name,Prayer
 data=advancement,
-data=inv,skill_guide_prayer_prayer
+data=inv,skill_guide_prayer
 data=unlock,-1,"To view the available prayers, select\nthe Prayer icon on the side interface.\nYou can see what each Prayer does by\nmoving your mouse over its icon."
 data=unlock,-1,
-data=unlock,50,Members: Use completed prayerbooks\n@dbl@to bless holy and unholy symbols.
+data=unlock,50,Members: Use completed prayer books\nto bless holy and unholy symbols.
 // ----
 
 [skill_guide_agility]
@@ -193,7 +195,7 @@ data=op,Shortcuts,skill_guide_agility_shortcuts
 // note: Using Courses for now. What was this originally? It has an inv...
 [skill_guide_agility_courses]
 table=skill_guides
-data=name,Agility - Courses
+data=name,Agility Courses.
 data=advancement,Access to:
 data=inv,skill_guide_agility
 data=unlock,1,Gnome Stronghold agility course.
@@ -209,8 +211,8 @@ data=unlock,60,Werewolf agility course.
 
 [skill_guide_agility_areas]
 table=skill_guides
-data=name,Agility - Areas
-data=advancement,Able to use the:
+data=name,Agility Areas.
+data=advancement,Access to:
 data=inv,skill_guide_agility_areas
 data=unlock,10,Rope swing to Moss Giant Island.
 data=unlock,12,Stepping stones in Karamja Dungeon.
@@ -224,39 +226,39 @@ data=unlock,67,Yanille Dungeon's rubble climb.
 
 [skill_guide_agility_shortcuts]
 table=skill_guides
-data=name,Agility - Shortcuts
-data=advancement,Able to use the:
+data=name,Agility Shortcuts.
+data=advancement,Access to:
 data=inv,skill_guide_agility_shortcuts
-data=unlock,5,Falador Agility Shortcut.
+data=unlock,5,Falador Agility shortcut.
 data=unlock,20,Coal Truck log balance.
-data=unlock,21,Varrock Agility Shortcut.
-data=unlock,26,Falador Agility Shortcut.
+data=unlock,21,Varrock Agility shortcut.
+data=unlock,26,Falador Agility shortcut.
 data=unlock,29,Lumbridge fence squeeze to swamp.
-data=unlock,31,Draynor Manor log balance to Champions guild.
+data=unlock,31,Draynor Manor stones to Champions' Guild.
 data=unlock,33,Ardougne log balance shortcut.
 data=unlock,37,Gnome Stronghold shortcut.
-data=unlock,38,Al Kharid mining pit cliff side scramble.
+data=unlock,38,Al Kharid mining pit cliffside scramble.
 data=unlock,41,"Trollheim, easy cliffside scramble."
-data=unlock,42,"Dwarven mine, narrow crevice."
-data=unlock,43,"Trollheim, medium cliffside scramble."
-data=unlock,44,"Trollheim, advanced cliffside scramble."
-data=unlock,46,"Cosmic Temple, medium narrow walkway."
-data=unlock,47,"Trollheim, hard cliffside scramble."
-data=unlock,48,Log balance to Fremmenick Province.
+data=unlock,42,Dwarven mine narrow crevice.
+data=unlock,43,Trollheim medium cliffside scramble.
+data=unlock,44,Trollheim advanced cliffside scramble.
+data=unlock,46,Cosmic Temple medium narrow walkway.
+data=unlock,47,Trollheim hard cliffside scramble.
+data=unlock,48,Log balance to Fremennik Province.
 data=unlock,51,Pipe from Edgeville dungeon to Varrock sewers.
-data=unlock,58,"Port Phasmatys, Ectopool shortcut."
-data=unlock,59,"Elven Overpass, easy cliffside scramble."
-data=unlock,61,"Slayer tower, medium spiked chain climb."
-data=unlock,62,"Slayer Dungeon, narrow crevice."
-data=unlock,64,Trollheim Wilderness Route.
+data=unlock,58,Port Phasmatys Ectopool shortcut.
+data=unlock,59,Elven Overpass easy cliffside scramble.
+data=unlock,61,Slayer Tower medium spiked chain climb.
+data=unlock,62,Slayer Dungeon narrow crevice.
+data=unlock,64,Trollheim Wilderness route.
 data=unlock,65,Temple on the Salve to Morytania shortcut.
-data=unlock,66,"Cosmic Temple, advanced narrow walkway."
-data=unlock,68,"Elven Overpass, medium cliffside scramble."
-data=unlock,70,Taverly Dungeon pipe squeeze to blue dragon lair.
-data=unlock,71,"Slayer tower, advanced spiked chain climb."
-data=unlock,80,Taverly Dungeon spiked blades jump.
+data=unlock,66,Cosmic Temple advanced narrow walkway.
+data=unlock,68,Elven Overpass medium cliffside scramble.
+data=unlock,70,Taverley Dungeon pipe squeeze to blue dragons.
+data=unlock,71,Slayer Tower advanced spiked chain climb.
+data=unlock,80,Taverley Dungeon spiked blades jump.
 data=unlock,81,Slayer Dungeon spiked blades jump.
-data=unlock,85,"Elven Overpass, advanced cliffside scramble."
+data=unlock,85,Elven Overpass advanced cliffside scramble.
 
 [skill_guide_herblore]
 table=skill_guide_ops
@@ -331,7 +333,6 @@ data=lookup,thieving
 data=op,Pickpocket,skill_guide_thieving_pickpocket
 data=op,Stalls,skill_guide_thieving_stalls
 data=op,Chests,skill_guide_thieving_chests
-// skill_guide_thieving_chests: inv 274
 // skill_guide_thieving_other: inv 415
 
 // note: derived from 2007 clientscript
@@ -641,21 +642,21 @@ data=unlock,3,Bronze medium helms.\n          1 Bar
 // [sic] exact number of spaces
 data=unlock,4,Bronze shortswords.\n          1 Bar
 // [sic] exact number of spaces
-data=unlock,4,Members: Bronze dart tips.\n          @dbl@1 Bar
+data=unlock,4,Members: Bronze dart tips.\n          1 Bar
 // [sic] exact number of spaces
-data=unlock,4,Members: Bronze wire.\n          @dbl@1 Bar
+data=unlock,4,Members: Bronze wire.\n          1 Bar
 // [sic] exact number of spaces
-data=unlock,4,Members: Bronze nails.\n          @dbl@1 Bar
+data=unlock,4,Members: Bronze nails.\n          1 Bar
 // [sic] exact number of spaces
 data=unlock,5,Bronze scimitars.\n          2 Bars
 // [sic] exact number of spaces
-data=unlock,5,Members: Bronze arrow heads.\n          @dbl@1 Bar
+data=unlock,5,Members: Bronze arrow heads.\n          1 Bar
 // [sic] exact number of spaces
 data=unlock,6,Bronze longswords.\n          2 Bars
 // [sic] exact number of spaces
 data=unlock,7,Bronze full helms.\n          2 Bars
 // [sic] exact number of spaces
-data=unlock,7,Members: Bronze throwing knives.\n          @dbl@1 Bar
+data=unlock,7,Members: Bronze throwing knives.\n          1 Bar
 // [sic] exact number of spaces
 data=unlock,8,Bronze square shields.\n          2 Bars
 // [sic] exact number of spaces
@@ -667,7 +668,7 @@ data=unlock,11,Bronze chainmail bodies.\n          3 Bars
 // [sic] exact number of spaces
 data=unlock,12,Bronze kite shields.\n          3 Bars
 // [sic] exact number of spaces
-data=unlock,13,Members: Bronze claws.\n          @dbl@2 Bars
+data=unlock,13,Members: Bronze claws.\n          2 Bars
 // [sic] exact number of spaces
 data=unlock,14,Bronze two handed swords.\n          3 Bars
 // [sic] exact number of spaces
@@ -688,20 +689,20 @@ data=unlock,16,Iron axes.\n          1 Bar
 data=unlock,17,Iron maces.\n          1 Bar
 data=unlock,18,Iron medium helms.\n          1 Bar
 data=unlock,19,Iron shortswords.\n          1 Bar
-data=unlock,19,Members: Iron dart tips.\n          @dbl@1 Bar
-data=unlock,19,Members: Iron nails.\n          @dbl@1 Bar
+data=unlock,19,Members: Iron dart tips.\n          1 Bar
+data=unlock,19,Members: Iron nails.\n          1 Bar
 data=unlock,20,Iron scimitars.\n          2 Bars
-data=unlock,20,Members: Iron arrow heads.\n          @dbl@1 Bar
+data=unlock,20,Members: Iron arrow heads.\n          1 Bar
 data=unlock,21,Iron longswords.\n          2 Bars
 data=unlock,22,Iron full helms.\n          2 Bars
-data=unlock,22,Members: Iron throwing knives.\n          @dbl@1 Bar
+data=unlock,22,Members: Iron throwing knives.\n          1 Bar
 data=unlock,23,Iron square shields.\n          2 Bars
 data=unlock,24,Iron warhammers.\n          3 Bars
 data=unlock,25,Iron battleaxes.\n          3 Bars
 data=unlock,26,Iron chainmail bodies.\n          3 Bars
-data=unlock,26,Members: Oil lantern frames.\n          @dbl@1 Bar
+data=unlock,26,Members: Oil lantern frames.\n          1 Bar
 data=unlock,27,Iron kite shields.\n          3 Bars
-data=unlock,28,Members: Iron claws.\n          @dbl@2 Bars
+data=unlock,28,Members: Iron claws.\n          2 Bars
 data=unlock,29,Iron two handed swords.\n          3 Bars
 data=unlock,31,Iron plate legs.\n          3 Bars
 data=unlock,31,Iron plate skirts.\n          3 Bars
@@ -718,25 +719,25 @@ data=unlock,31,Steel axes.\n          1 Bar
 data=unlock,32,Steel maces.\n          1 Bar
 data=unlock,33,Steel medium helms.\n          1 Bar
 data=unlock,34,Steel shortswords.\n          1 Bar
-data=unlock,34,Members: Steel nails.\n          @dbl@1 Bar
-data=unlock,34,Members: Steel dart tips.\n          @dbl@1 Bar
+data=unlock,34,Members: Steel nails.\n          1 Bar
+data=unlock,34,Members: Steel dart tips.\n          1 Bar
 data=unlock,35,Steel scimitars.\n          2 Bars
-data=unlock,35,Members: Steel arrow heads.\n          @dbl@1 Bar
-data=unlock,35,Members: Cannonballs.\n          @dbl@1 Bar
+data=unlock,35,Members: Steel arrow heads.\n          1 Bar
+data=unlock,35,Members: Cannonballs.\n          1 Bar
 data=unlock,36,Steel longswords.\n          2 Bars
 data=unlock,37,Steel full helms.\n          2 Bars
-data=unlock,37,Members: Steel throwing knives.\n          @dbl@1 Bar
+data=unlock,37,Members: Steel throwing knives.\n          1 Bar
 data=unlock,38,Steel square shields.\n          2 Bars
 data=unlock,39,Steel warhammers.\n          3 Bars
 data=unlock,40,Steel battleaxes.\n          3 Bars
 data=unlock,41,Steel chainmail bodies.\n          3 Bars
 data=unlock,42,Steel kite shields.\n          3 Bars
-data=unlock,43,Members: Steel claws.\n          @dbl@2 Bars
+data=unlock,43,Members: Steel claws.\n          2 Bars
 data=unlock,44,Steel two handed swords.\n          3 Bars
 data=unlock,46,Steel plate legs.\n          3 Bars
 data=unlock,46,Steel plate skirts.\n          3 Bars
 data=unlock,48,Steel plate bodies.\n          5 Bars
-data=unlock,49,Members: Bullseye lantern frames.\n          @dbl@1 Bar
+data=unlock,49,Members: Bullseye lantern frames.\n          1 Bar
 
 // note: derived from 2007 clientscript
 [skill_guide_smithing_mithril]
@@ -749,19 +750,19 @@ data=unlock,51,Mithril axes.\n          1 Bar
 data=unlock,52,Mithril maces.\n          1 Bar
 data=unlock,53,Mithril medium helms.\n          1 Bar
 data=unlock,54,Mithril shortswords.\n          1 Bar
-data=unlock,54,Members: Mithril dart tips.\n          @dbl@1 Bar
-data=unlock,54,Members: Mithril nails.\n          @dbl@1 Bar
+data=unlock,54,Members: Mithril dart tips.\n          1 Bar
+data=unlock,54,Members: Mithril nails.\n          1 Bar
 data=unlock,55,Mithril scimitars.\n          2 Bars
-data=unlock,55,Members: Mithril arrow heads.\n          @dbl@1 Bar
+data=unlock,55,Members: Mithril arrow heads.\n          1 Bar
 data=unlock,56,Mithril longswords.\n          2 Bars
 data=unlock,57,Mithril full helms.\n          2 Bars
-data=unlock,57,Members: Mithril throwing knives.\n          @dbl@1 Bar
+data=unlock,57,Members: Mithril throwing knives.\n          1 Bar
 data=unlock,58,Mithril square shields.\n          2 Bars
 data=unlock,59,Mithril warhammers.\n          3 Bars
 data=unlock,60,Mithril battleaxes.\n          3 Bars
 data=unlock,61,Mithril chainmail bodies.\n          3 Bars
 data=unlock,62,Mithril kite shields.\n          3 Bars
-data=unlock,63,Members: Mithril claws.\n          @dbl@2 Bars
+data=unlock,63,Members: Mithril claws.\n          2 Bars
 data=unlock,64,Mithril two handed swords.\n          3 Bars
 data=unlock,66,Mithril plate legs.\n          3 Bars
 data=unlock,66,Mithril plate skirts.\n          3 Bars
@@ -778,19 +779,19 @@ data=unlock,71,Adamant axes.\n          1 Bar
 data=unlock,72,Adamant maces.\n          1 Bar
 data=unlock,73,Adamant medium helms.\n          1 Bar
 data=unlock,74,Adamant shortswords.\n          1 Bar
-data=unlock,74,Members: Adamant dart tips.\n          @dbl@1 Bar
-data=unlock,74,Members: Adamant nails.\n          @dbl@1 Bar
+data=unlock,74,Members: Adamant dart tips.\n          1 Bar
+data=unlock,74,Members: Adamant nails.\n          1 Bar
 data=unlock,75,Adamant scimitars.\n          2 Bars
-data=unlock,75,Members: Adamant arrow heads.\n          @dbl@1 Bar
+data=unlock,75,Members: Adamant arrow heads.\n          1 Bar
 data=unlock,76,Adamant longswords.\n          2 Bars
 data=unlock,77,Adamant full helms.\n          2 Bars
-data=unlock,77,Members: Adamant throwing knives.\n          @dbl@1 Bar
+data=unlock,77,Members: Adamant throwing knives.\n          1 Bar
 data=unlock,78,Adamant square shields.\n          2 Bars
 data=unlock,79,Adamant warhammers.\n          3 Bars
 data=unlock,80,Adamant battleaxes.\n          3 Bars
 data=unlock,81,Adamant chainmail bodies.\n          3 Bars
 data=unlock,82,Adamant kite shields.\n          3 Bars
-data=unlock,83,Members: Adamant claws.\n          @dbl@2 Bars
+data=unlock,83,Members: Adamant claws.\n          2 Bars
 data=unlock,84,Adamant two handed swords.\n          3 Bars
 data=unlock,86,Adamant plate legs.\n          3 Bars
 data=unlock,86,Adamant plate skirts.\n          3 Bars
@@ -807,19 +808,19 @@ data=unlock,86,Rune axes.\n          1 Bar
 data=unlock,87,Rune maces.\n          1 Bar
 data=unlock,88,Rune medium helms.\n          1 Bar
 data=unlock,89,Rune shortswords.\n          1 Bar
-data=unlock,89,Members: Rune dart tips.\n          @dbl@1 Bar
-data=unlock,89,Members: Rune nails.\n          @dbl@1 Bar
+data=unlock,89,Members: Rune dart tips.\n          1 Bar
+data=unlock,89,Members: Rune nails.\n          1 Bar
 data=unlock,90,Rune scimitars.\n          2 Bars
-data=unlock,90,Members: Rune arrow heads.\n          @dbl@1 Bar
+data=unlock,90,Members: Rune arrow heads.\n          1 Bar
 data=unlock,91,Rune longswords.\n          2 Bars
 data=unlock,92,Rune full helms.\n          2 Bars
-data=unlock,92,Members: Rune throwing knives.\n          @dbl@1 Bar
+data=unlock,92,Members: Rune throwing knives.\n          1 Bar
 data=unlock,93,Rune square shields.\n          2 Bars
 data=unlock,94,Rune warhammers.\n          3 Bars
 data=unlock,95,Rune battleaxes.\n          3 Bars
 data=unlock,96,Rune chainmail bodies.\n          3 Bars
 data=unlock,97,Rune kite shields.\n          3 Bars
-data=unlock,98,Members: Rune claws.\n          @dbl@2 Bars
+data=unlock,98,Members: Rune claws.\n          2 Bars
 data=unlock,99,Rune two handed swords.\n          3 Bars
 data=unlock,99,Rune plate legs.\n          3 Bars
 data=unlock,99,Rune plate skirts.\n          3 Bars
@@ -1018,16 +1019,16 @@ table=skill_guides
 data=name,Cooking - Brewing
 data=advancement,Able to make:
 data=inv,skill_guide_cooking_brewing
-data=unlock,14,Members: Cider.\n @dbl@4 Apple mush
-data=unlock,19,Members: Dwarven Stout.\n @dbl@4 Hammerstone hops
-data=unlock,24,Members: Asgarnian Ale.\n @dbl@4 Asgarnian hops
-data=unlock,29,Members: Greenmans Ale.\n @dbl@4 Harralander leaves
-data=unlock,34,Members: Wizard's Mind Bomb.\n @dbl@4 Yanillian hops
-data=unlock,39,Members: Dragon Bitter\n @dbl@4 Krandorian hops
-data=unlock,44,Members: Moonlight Mead.\n @dbl@4 Bittercap mushrooms
-data=unlock,49,Members: Axeman's Folly.\n @dbl@1 Oak root
-data=unlock,54,Members: Chef's Delight.\n @dbl@4 Portions of chocolate dust
-data=unlock,59,Members: Slayer's Respite.\n @dbl@4 Wildblood hops
+data=unlock,14,Members: Cider.\n 4 Apple mush
+data=unlock,19,Members: Dwarven Stout.\n 4 Hammerstone hops
+data=unlock,24,Members: Asgarnian Ale.\n 4 Asgarnian hops
+data=unlock,29,Members: Greenmans Ale.\n 4 Harralander leaves
+data=unlock,34,Members: Wizard's Mind Bomb.\n 4 Yanillian hops
+data=unlock,39,Members: Dragon Bitter\n 4 Krandorian hops
+data=unlock,44,Members: Moonlight Mead.\n 4 Bittercap mushrooms
+data=unlock,49,Members: Axeman's Folly.\n 1 Oak root
+data=unlock,54,Members: Chef's Delight.\n 4 Portions of chocolate dust
+data=unlock,59,Members: Slayer's Respite.\n 4 Wildblood hops
 
 [skill_guide_cooking_vegetables]
 table=skill_guides
@@ -1248,7 +1249,7 @@ data=unlock,60,Nose Peg.
 [skill_guide_farming]
 table=skill_guide_ops
 data=lookup,farming
-data=op,Allotments,skill_guide_farming_allotments
+data=op,Allotments,skill_guide_farming_veg
 data=op,Hops,skill_guide_farming_hops
 data=op,Trees,skill_guide_farming_trees
 data=op,Fruit trees,skill_guide_farming_fruit_trees
@@ -1258,11 +1259,11 @@ data=op,Herbs,skill_guide_farming_herbs
 data=op,Special,skill_guide_farming_special
 data=op,Scarecrow,skill_guide_farming_scarecrow
 
-[skill_guide_farming_allotments]
+[skill_guide_farming_veg]
 table=skill_guides
 data=name,Farming - Allotments
 data=advancement,Able to grow:
-data=inv,skill_guide_farming_allotments
+data=inv,skill_guide_farming_veg
 data=unlock,1,Potatoes.
 data=unlock,5,Onions.
 data=unlock,7,Cabbages.
@@ -1368,4 +1369,4 @@ table=skill_guides
 data=name,Farming - Scarecrow
 data=advancement,
 data=inv,skill_guide_farming_scarecrow
-data=unlock,23,"Able to make and place a scarecrow.\n\n\nScarecrows ward sweetcorn from being attacked\nby birds, which helps to prevent disease.\n\nHow to make a scarecrow:\n\n1. Fill an empty sack with straw from a bail.\n\n2. Drive the hay sack onto a bronze spear.\n\n3. Place a watermelon on top as a head."
+data=unlock,23,"Able to make and place a scarecrow.\n\n\n@bla@Scarecrows ward sweetcorn from being attacked\nby birds, which helps to prevent disease.\n\nHow to make a scarecrow:\n\n1. Fill an empty sack with straw from a bail.\n\n2. Drive the hay sack onto a bronze spear.\n\n3. Place a watermelon on top as a head."
