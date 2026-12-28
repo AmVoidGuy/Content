@@ -206,7 +206,7 @@ data=unlock,25,Werewolf skullball course.
 data=unlock,35,Barbarian Outpost agility course.
 data=unlock,40,High level agility arena obstacles.
 data=unlock,50,Use crystal equipment.
-data=unlock,52,Wilderness course.
+data=unlock,52,Wilderness agility course.
 data=unlock,60,Werewolf agility course.
 
 [skill_guide_agility_areas]
@@ -216,9 +216,9 @@ data=advancement,Access to:
 data=inv,skill_guide_agility_areas
 data=unlock,10,Rope swing to Moss Giant Island.
 data=unlock,12,Stepping stones in Karamja Dungeon.
-data=unlock,15,Monkey bars under Edgeville.
+data=unlock,15,Monkey Bars under Edgeville.
 data=unlock,22,Pipe contortion in Karamja Dungeon.
-data=unlock,30,Stepping stones in south-eastern Karamja.
+data=unlock,30,Stepping stones in south eastern Karamja.
 data=unlock,34,Pipe contortion in Karamja Dungeon.
 data=unlock,45,Elf area log balance.
 data=unlock,49,Contortion in Yanille Dungeon small room.
