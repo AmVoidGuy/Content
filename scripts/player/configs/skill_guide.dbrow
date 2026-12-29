@@ -1243,7 +1243,7 @@ data=unlock,35,Wall Beasts.
 data=unlock,40,Basilisks.
 data=unlock,42,Fever Spiders.
 data=unlock,45,Infernal Mages.
-data=unlock,50,Bloodveld.
+data=unlock,50,Bloodvelds.
 data=unlock,52,Jellies.
 data=unlock,55,Turoth.
 data=unlock,60,Aberrant Specters.
@@ -1253,7 +1253,7 @@ data=unlock,72,Skeletal Wyverns.
 data=unlock,75,Gargoyles.
 data=unlock,80,Nechryael.
 data=unlock,85,Abyssal Demons.
-data=unlock,90,Dark beasts.
+data=unlock,90,Dark Beasts.
 
 [skill_guide_slayer_equipment]
 table=skill_guides
@@ -1359,7 +1359,7 @@ data=unlock,11,Rosemary.\n@dbl@Protects @dre@cabbages @dbl@from disease
 data=unlock,23,Make and place a scarecrow.\n@dbl@Protects @dre@sweetcorn @dbl@from birds.
 data=unlock,24,Nasturtiums.\n@dbl@Protects @dre@watermelons @dbl@from disease.
 data=unlock,25,Woad.
-data=unlock,26,Limpwurt plants.
+data=unlock,26,Limpwurt Plants.
 
 [skill_guide_farming_herbs]
 table=skill_guides
@@ -1397,4 +1397,4 @@ table=skill_guides
 data=name,Farming - Scarecrow
 data=advancement,
 data=inv,skill_guide_farming_scarecrow
-data=unlock,23,"Able to make and place a scarecrow.\n\n\n@bla@Scarecrows ward sweetcorn from being attacked\nby birds, which helps to prevent disease.\n\nHow to make a scarecrow:\n\n1. Fill an empty sack with straw from a bail.\n\n2. Drive the hay sack onto a bronze spear.\n\n3. Place a watermelon on top as a head.\n\n4. Stand the scarecrow in an empty flower patch."
+data=unlock,23,"Able to make and place a scarecrow.\n\n\n@bla@Scarecrows ward sweetcorn from being attacked\n by birds, which helps to prevent disease.\n\nHow to make a scarecrow:\n\n\n   1. Fill an empty sack with straw from a bail.\n\n\n   2. Drive the hay sack onto a bronze spear.\n\n\n   3. Place a watermelon on top as a head.\n\n\n   4. Stand the scarecrow in an empty flower patch."
