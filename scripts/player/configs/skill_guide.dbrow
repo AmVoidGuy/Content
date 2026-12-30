@@ -1078,7 +1078,7 @@ data=op,Firemaking,skill_guide_firemaking_firemaking
 [skill_guide_firemaking_firemaking]
 table=skill_guides
 data=name,Firemaking
-data=advancement,Able to burn:
+data=advancement,Able to light:
 data=inv,skill_guide_firemaking
 data=unlock,1,Normal logs.
 data=unlock,1,Members: Torches.
