@@ -1,0 +1,6 @@
+[oploc1,_dairychurn]
+if (map_members = ^false) {
+     mes(^mes_members_feature);
+} else {
+    // Will be updated for P2P launch.
+}
